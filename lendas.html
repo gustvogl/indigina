@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+            <html lang="pt-BR">
+            <head>
+              <meta charset="UTF-8" />
+              <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+              <meta name="description" content="Explore lendas indígenas organizadas por tradição e região cultural." />
+              <meta name="theme-color" content="#1a1208" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+              <title>Lendas — Lendas Indígenas</title>
+              <link rel="preconnect" href="https://fonts.googleapis.com" />
+              <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+              <link rel="stylesheet" href="style.css" />
+              <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+            </head>
+            <body class="page-inner">
+              <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+            <nav class="navbar navbar-dark">
+    <a class="nav-logo" href="index.html" aria-label="Lendas Indígenas - início">
+      <span>LENDAS</span>
+      <span>INDÍGENAS</span>
+    </a>
+    <ul class="nav-links">
+<li><a href="index.html">INÍCIO</a></li>
+<li><a href="lendas.html" class="active" aria-current="page">LENDAS</a></li>
+<li><a href="povos.html">POVOS</a></li>
+<li><a href="sobre.html">SOBRE</a></li>
+<li><a href="contato.html">CONTATO</a></li>
+    </ul>
+    <button class="nav-search" type="button" aria-label="Abrir busca">⌕</button>
+    <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </nav>
+
+        <main id="conteudo">
+          <section class="page-header">
+            <h1 class="page-title">LENDAS</h1>
+            <p class="page-desc">Descubra histórias, símbolos e ensinamentos de diferentes tradições.</p>
+          </section>
+
+          <section class="section-lendas-list">
+            <div class="container">
+              <div class="editorial-note">
+                As narrativas indígenas possuem múltiplas versões. Aqui apresentamos recontos introdutórios, não formas únicas ou definitivas.
+              </div>
+
+              <div class="filter-tabs" role="tablist" aria-label="Filtrar lendas por tradição">
+                <button class="tab active" type="button" data-filter="todas">TODAS</button>
+                <button class="tab" type="button" data-filter="tupi">TUPI</button>
+                <button class="tab" type="button" data-filter="tupi-guarani">TUPI-GUARANI</button>
+                <button class="tab" type="button" data-filter="alto-xingu">ALTO XINGU</button>
+                <button class="tab" type="button" data-filter="amazonia">AMAZÔNIA</button>
+              </div>
+
+              <div class="lendas-list" id="lendas-list">
+                <article class="lenda-item" data-category="tupi">
+  <div class="lenda-img" style="background-image:url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=500&q=80')"></div>
+  <div class="lenda-info">
+    <h3>A LENDA DA MANDIOCA</h3>
+    <p class="lenda-povo">Tradição Tupi</p>
+    <p>Uma narrativa sobre Mani e o surgimento de um alimento central para muitos povos indígenas.</p>
+    <a href="lenda-mandioca.html" class="card-link">LER MAIS →</a>
+  </div>
+</article>
+
+<article class="lenda-item" data-category="tupi-guarani">
+  <div class="lenda-img" style="background-image:url('https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=500&q=80')"></div>
+  <div class="lenda-info">
+    <h3>O CURUPIRA</h3>
+    <p class="lenda-povo">Tradição Tupi-Guarani</p>
+    <p>O guardião das matas que confunde quem destrói a floresta.</p>
+    <a href="lenda-curupira.html" class="card-link">LER MAIS →</a>
+  </div>
+</article>
+
+<article class="lenda-item" data-category="alto-xingu">
+  <div class="lenda-img" style="background-image:url('https://images.unsplash.com/photo-1501854140801-50d01698950b?w=500&q=80')"></div>
+  <div class="lenda-info">
+    <h3>A ORIGEM DO ARCO-ÍRIS</h3>
+    <p class="lenda-povo">Narrativa do Alto Xingu</p>
+    <p>Um reconto poético sobre cores, chuva e reconciliação entre céu e terra.</p>
+    <a href="lenda-arco-iris.html" class="card-link">LER MAIS →</a>
+  </div>
+</article>
+
+<article class="lenda-item" data-category="amazonia">
+  <div class="lenda-img" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=80')"></div>
+  <div class="lenda-info">
+    <h3>A LENDA DA IARA</h3>
+    <p class="lenda-povo">Folclore Amazônico</p>
+    <p>A senhora das águas que encanta quem se aproxima dos rios sem prudência.</p>
+    <a href="lenda-iara.html" class="card-link">LER MAIS →</a>
+  </div>
+</article>
+
+<article class="lenda-item" data-category="amazonia">
+  <div class="lenda-img" style="background-image:url('https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=500&q=80')"></div>
+  <div class="lenda-info">
+    <h3>A CRIAÇÃO DA NOITE</h3>
+    <p class="lenda-povo">Narrativa Amazônica</p>
+    <p>Uma história sobre o momento em que o mundo recebeu o descanso e a alternância entre claro e escuro.</p>
+    <a href="lenda-criacao-da-noite.html" class="card-link">LER MAIS →</a>
+  </div>
+</article>
+              </div>
+              <p class="empty-state" id="lendas-empty" hidden>Nenhuma lenda encontrada para este filtro.</p>
+            </div>
+          </section>
+        </main>
+
+        <footer class="footer">
+  <div class="footer-logo">
+    <span>LENDAS</span>
+    <span>INDÍGENAS</span>
+  </div>
+  <nav class="footer-nav" aria-label="Navegação do rodapé">
+    <a href="index.html">INÍCIO</a>
+    <a href="lendas.html">LENDAS</a>
+    <a href="povos.html">POVOS</a>
+    <a href="sobre.html">SOBRE</a>
+    <a href="contato.html">CONTATO</a>
+  </nav>
+  <p class="footer-copy">© <span data-current-year></span> Lendas Indígenas. Todos os direitos reservados.</p>
+</footer>
+
+              <script src="main.js"></script>
+            </body>
+            </html>
